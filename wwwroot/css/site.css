@@ -1,0 +1,138 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+    background-color: #121212; 
+    color: #f0f0f0; 
+    margin-bottom: 60px; 
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container, .row {
+    color: #f0f0f0;
+}
+h1, h4 {
+    color: #BB86FC; 
+}
+hr {
+    border-top: 1px solid #444444;
+}
+.navbar {
+    background-color: #1F1B24 !important; 
+    border-bottom: 1px solid #3700B3 !important; 
+}
+.navbar-brand {
+    color: #BB86FC !important; 
+    font-weight: bold;
+}
+.navbar-nav .nav-link {
+    color: #f0f0f0 !important; 
+    transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+        color: #03DAC6 !important; 
+        text-shadow: 0 0 5px rgba(3, 218, 198, 0.5); 
+}
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+.btn-primary {
+    color: #000000; /* Texto do botão preto */
+    background-color: #BB86FC; /* Cor de destaque (Roxo Claro) */
+    border-color: #BB86FC;
+    transition: all 0.3s ease; /* Adiciona uma transição suave para o efeito */
+}
+.btn-primary:hover {
+        color:mediumslateblue; /* Texto do botão branco */
+        background-color: #3700B3; /* Cor de fundo mais escura */
+        border-color: #3700B3;
+        box-shadow: 0 0 10px rgba(187, 134, 252, 0.5); /* Adiciona um brilho suave */
+}
+a {
+    color: #03DAC6; 
+}
+    a:hover {
+        color: #FFFFFF;
+    }
+
+.form-control {
+    background-color: #1e1e1e; 
+    color: #f0f0f0; 
+    border-color: #444444;
+}
+    .form-control:focus {
+        background-color: #1e1e1e;
+        color: #f0f0f0;
+        border-color: #BB86FC; 
+        box-shadow: 0 0 0 0.25rem rgba(187, 134, 252, 0.25);
+    }
+.control-label {
+    color: #f0f0f0;
+}
+.text-primary-custom {
+    color: #BB86FC !important; 
+}
+
+.bg-primary-custom {
+    background-color: #BB86FC !important; 
+    color: #000000 !important;
+}
+
+.bg-dark-secondary {
+    background-color: #1F1B24 !important; 
+}
+
+.btn-primary-custom {
+    color: #000000 !important;
+    background-color: #BB86FC !important;
+    border-color: #BB86FC !important;
+}
+
+    .btn-primary-custom:hover {
+        background-color: #3700B3 !important;
+        color:mediumslateblue !important;
+    }
+
+.table-info-custom {
+    background-color: #3700B3 !important;
+    color: #FFFFFF !important;
+}
+.card {
+    background-color: #1F1B24; 
+    border: 1px solid #444444;
+    color: #f0f0f0; 
+}
+
+.display-6.text-danger {
+    color: #BB86FC !important; /
+    font-weight: bold;
+}
+
+h3 {
+    color: #03DAC6; 
+}

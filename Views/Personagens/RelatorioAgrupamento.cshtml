@@ -1,0 +1,42 @@
+﻿@model IEnumerable<WebPersonagens.Models.ContagemPorUniversoViewModel>
+
+@{
+    ViewData["Title"] = "Relatório de Personagens por Universo";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1 class="text-primary-custom">@ViewData["Title"]</h1>
+<p class="text-light-subtle">Contagem de personagens agrupados por seu universo de origem.</p>
+<hr class="mb-4" />
+
+<div class="card bg-dark-secondary border-secondary shadow-lg p-3">
+    <div class="card-body">
+        <table class="table table-dark table-striped table-bordered">
+            <thead class="table-info-custom">
+                <tr>
+                    <th>@Html.DisplayNameFor(model => model.NomeUniverso)</th>
+                    <th class="text-center">@Html.DisplayNameFor(model => model.ContagemPersonagens)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(modelItem => item.NomeUniverso)</td>
+                        <td class="text-center">
+                            <span class="badge bg-primary-custom rounded-pill fs-6 p-2">
+                                @Html.DisplayFor(modelItem => item.ContagemPersonagens)
+                            </span>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="mt-4">
+    <a asp-controller="Home" asp-action="Index" class="btn btn-secondary-custom">
+        <i class="fas fa-arrow-left me-1"></i> Voltar ao Início
+    </a>
+</div>

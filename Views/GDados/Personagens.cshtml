@@ -1,0 +1,57 @@
+﻿@model IEnumerable<WebPersonagens.Models.Personagem>
+
+@{
+    ViewData["Title"] = "Personagens";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Dados Gerados para Personagens</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Nome)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Descricao)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Nivel)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VidaMaxima)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Profissao)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Universo)
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Nome)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Descricao)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Nivel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.VidaMaxima)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Profissao.Descricao)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Universo.Descricao)
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
